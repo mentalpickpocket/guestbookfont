@@ -1,0 +1,14 @@
+@font-face {
+  font-family: 'NimbusSans';
+  src: url('/fonts/NIMBUSSANL-REG.TTF') format('truetype');
+  font-weight: 400; /* или normal */
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'NimbusSans';
+  src: url('/fonts/NIMBUSSANL-BOL.TTF') format('truetype');
+  font-weight: 700; /* или bold */
+  font-style: normal;
+  font-display: swap;
+}
